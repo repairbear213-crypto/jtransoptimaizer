@@ -6,10 +6,11 @@ plugins {
 group = 'com.repair.jtransoptimizer'
 version = '0.4.1'
 base { archivesName = 'jtransoptimizer' }
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 minecraft {
-    mappings channel: 'official', version: '1.20.1'
+    mappings channel: 'official', version: '1.21.1'
+    reobf = false
 }
 
 repositories {
@@ -17,7 +18,7 @@ repositories {
 }
 
 dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
+    minecraft 'net.minecraftforge:forge:1.21.1-52.1.0'
     compileOnly 'org.spongepowered:mixin:0.8.5'
 }
 
@@ -26,7 +27,7 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 tasks.named('jar', Jar) {
-    archiveFileName = "jtransoptimizer-${project.version}-1.20.1-forge.jar"
+    archiveFileName = "jtransoptimizer-${project.version}-1.21.1-forge.jar"
     manifest {
         attributes(
             'MixinConfigs': 'jtransoptimizer.mixins.json',
@@ -34,5 +35,4 @@ tasks.named('jar', Jar) {
         )
     }
     from 'LICENSE'
-    finalizedBy 'reobfJar'
 }

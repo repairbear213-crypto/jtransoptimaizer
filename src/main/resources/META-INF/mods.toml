@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[47,)"
+loaderVersion="[52,)"
 license="MIT"
 
 [[mods]]
@@ -13,14 +13,14 @@ description='''All Japanese Translate の動作を軽くする非公式アドオ
 [[dependencies.jtransoptimizer]]
 modId="forge"
 mandatory=true
-versionRange="[47,)"
+versionRange="[52,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.jtransoptimizer]]
 modId="minecraft"
 mandatory=true
-versionRange="[1.20.1]"
+versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
 
