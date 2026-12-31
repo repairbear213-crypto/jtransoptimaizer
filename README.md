@@ -1,5 +1,5 @@
 # JTrans Optimizer
-
+## 現在開発中です！！まだ正常に動作する可能性は低いです！！
 mod「All Japanese Translate」(jtrans)の動作を軽くする非公式アドオンです。
 
 ## 効果
