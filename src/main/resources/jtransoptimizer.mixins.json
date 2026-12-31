@@ -3,7 +3,7 @@
   "minVersion": "0.8",
   "package": "com.repair.jtransoptimizer.mixin",
   "plugin": "com.repair.jtransoptimizer.mixin.MixinPlugin",
-  "compatibilityLevel": "JAVA_17",
-  "client": ["CodModesMixin", "ControlModelMixin", "HcEngineMixin", "HardcodedTextMixin", "HeapPackMixin", "McaQuestsMixin"],
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CodModesMixin", "ControlModelMixin", "HcEngineMixin", "HardcodedTextMixin", "HeapPackMixin", "McaQuestsMixin", "NeoCallersMixin", "NeoHardcodedMixin"],
   "injectors": { "defaultRequire": 0 }
 }

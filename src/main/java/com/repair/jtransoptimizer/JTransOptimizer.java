@@ -1,17 +1,17 @@
 package com.repair.jtransoptimizer;
 
 import com.repair.jtransoptimizer.core.Platform;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.fml.DistExecutor;
-import net.minecraftforge.fml.common.Mod;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
 
-@Mod(JTransOptimizer.MOD_ID)
+@Mod(value = JTransOptimizer.MOD_ID, dist = Dist.CLIENT)
 public final class JTransOptimizer {
     public static final String MOD_ID = "jtransoptimizer";
 
-    public JTransOptimizer() {
+    public JTransOptimizer(IEventBus bus) {
         if (Platform.isSupported()) {
-            DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> ClientSetup::register);
+            ClientSetup.register(bus);
         }
     }
 }

@@ -1,24 +1,15 @@
 plugins {
-    id 'java'
-    id 'net.minecraftforge.gradle' version '[6.0.24,6.2)'
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.78'
 }
 
 group = 'com.repair.jtransoptimizer'
 version = '0.4.1'
 base { archivesName = 'jtransoptimizer' }
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
-minecraft {
-    mappings channel: 'official', version: '1.20.1'
-}
-
-repositories {
-    maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
-}
-
-dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
-    compileOnly 'org.spongepowered:mixin:0.8.5'
+neoForge {
+    version = '21.1.77'
 }
 
 tasks.withType(JavaCompile).configureEach {
@@ -26,13 +17,11 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 tasks.named('jar', Jar) {
-    archiveFileName = "jtransoptimizer-${project.version}-1.20.1-forge.jar"
+    archiveFileName = "jtransoptimizer-${project.version}-1.21.1-neoforge.jar"
     manifest {
         attributes(
-            'MixinConfigs': 'jtransoptimizer.mixins.json',
             'Implementation-Version': project.version
         )
     }
     from 'LICENSE'
-    finalizedBy 'reobfJar'
 }
