@@ -1,6 +1,6 @@
 # JTrans Optimizer
 
-mod「All Japanese Translate」(jtrans)の動作を軽くする非公式アドオンです。翻訳の内容は変わりません。
+mod「All Japanese Translate」(jtrans)の動作を軽くする非公式アドオンです。
 
 ## 効果
 
@@ -11,7 +11,6 @@ mod「All Japanese Translate」(jtrans)の動作を軽くする非公式アド�
 - 画面に文字を表示するときの負荷を減らします
 - 読み込み後に残るメモリの使用量を減らします
 
-※ jtrans の jar の容量は変わりません。
 
 ## 対応環境
 
@@ -38,9 +37,6 @@ jtrans の設定画面で保存すると、リソースが再読み込みされ�
 
 `config/jtrans/filtered-packs-v2` が大きくなっている場合は、ゲームを終了してから、このフォルダを削除してください。必要な分は自動で作り直されます。
 
-## 導入方法
-
-jtrans と一緒に、`mods` フォルダへ jar を入れてください。
 
 ## 不具合の報告
 
