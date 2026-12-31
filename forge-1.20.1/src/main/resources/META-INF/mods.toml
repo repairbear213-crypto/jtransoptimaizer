@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="jtransoptimizer"
+version="${file.jarVersion}"
+displayName="JTrans Optimizer"
+authors="repairbear"
+displayTest="IGNORE_ALL_VERSION"
+description='''All Japanese Translate の動作を軽くする非公式アドオン(client_side 専用)'''
+
+[[dependencies.jtransoptimizer]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.jtransoptimizer]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.jtransoptimizer]]
+modId="jtrans"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"
