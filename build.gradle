@@ -8,11 +8,6 @@ version = '0.4.1'
 base { archivesName = 'jtransoptimizer' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
-sourceSets.main {
-    java.srcDir '../common/java'
-    resources.srcDir '../common/forge-resources'
-}
-
 minecraft {
     mappings channel: 'official', version: '1.20.1'
 }
@@ -38,6 +33,6 @@ tasks.named('jar', Jar) {
             'Implementation-Version': project.version
         )
     }
-    from '../LICENSE'
+    from 'LICENSE'
     finalizedBy 'reobfJar'
 }

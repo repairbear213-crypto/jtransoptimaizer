@@ -14,11 +14,11 @@ mod「All Japanese Translate」(jtrans)の動作を軽くする非公式アド�
 
 ## 対応環境
 
-| Minecraft | ローダー | jar |
-|---|---|---|
-| 1.20.1 | Forge 47 以降 | `jtransoptimizer-<バージョン>-1.20.1-forge.jar` |
-| 1.21.1 | Forge 52 以降 | `jtransoptimizer-<バージョン>-1.21.1-forge.jar` |
-| 1.21.1 | NeoForge 21.1 以降 | `jtransoptimizer-<バージョン>-1.21.1-neoforge.jar` |
+| Minecraft | ローダー | ブランチ | jar |
+|---|---|---|---|
+| 1.20.1 | Forge 47 以降 | `main` | `jtransoptimizer-<バージョン>-1.20.1-forge.jar` |
+| 1.21.1 | Forge 52 以降 | `forge-1.21.1` | `jtransoptimizer-<バージョン>-1.21.1-forge.jar` |
+| 1.21.1 | NeoForge 21.1 以降 | `neoforge-1.21.1` | `jtransoptimizer-<バージョン>-1.21.1-neoforge.jar` |
 
 All Japanese Translate 1.9.5 または 1.9.6 が必要です。  
 起動に何十分もかかる不具合の修正は Forge 版のみです(NeoForge では起こりません)。

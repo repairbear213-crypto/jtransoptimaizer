@@ -1,9 +1,0 @@
-{
-  "required": false,
-  "minVersion": "0.8",
-  "package": "com.repair.jtransoptimizer.mixin",
-  "plugin": "com.repair.jtransoptimizer.mixin.MixinPlugin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["CodModesMixin", "ControlModelMixin", "HcEngineMixin", "HardcodedTextMixin", "HeapPackMixin", "McaQuestsMixin", "NeoCallersMixin", "NeoHardcodedMixin"],
-  "injectors": { "defaultRequire": 0 }
-}
